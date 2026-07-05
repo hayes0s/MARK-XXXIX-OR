@@ -5,6 +5,8 @@ import sys
 import traceback
 from pathlib import Path
 
+from core.logger import logger
+
 import sounddevice as sd
 from google import genai
 from google.genai import types
@@ -884,4 +886,7 @@ def main():
 
 
 if __name__ == "__main__":
+    logger.info("=" * 60)
+    logger.info("MARK-XXXIX-OR STARTED")
+    logger.info("=" * 60)
     main()
